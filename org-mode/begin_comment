@@ -1,7 +1,7 @@
 # -*- mode: snippet -*-
 # name: #+begin_comment block
-# key: <c
-# uuid: <c
+# key: <C
+# uuid: <C
 # --
 #+begin_comment
 `yas-selected-text`$0
